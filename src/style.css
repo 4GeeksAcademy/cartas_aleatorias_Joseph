@@ -1,5 +1,69 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
+body {
+    background: green;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.page-center {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#cartaPrincipal.card {
+    width: 350px;
+    height: 500px;
+    border-radius: 20px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: strech;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
     background: white;
+    position: relative;
+}
+
+#first_Icon,
+#second_Icon {
+    font-size: 84px;
+    line-height: 1;
+    user-select: none;
+}
+
+#second_Icon {
+    transform: rotate(180deg);
+    text-align: right;
+}
+
+#number{
+    font-size: 160px;
+    text-align: center;
+    user-select: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.rojo {
+    color: red;
+}
+.negro{
+    color: black;
+}
+
+.boton-container {
+    width: 350px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+#botonNuevaCarta {
+    background-color: black ;
+    border-color:black;
 }
